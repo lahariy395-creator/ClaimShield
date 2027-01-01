@@ -1,0 +1,106 @@
+{
+  "info": {
+    "name": "Health Claims & Fraud Risk System API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Ready-to-import Postman collection for testing Auth, Claims, ML, ETL, AI Chatbot, GenAI, Prompts, and Multi-DB endpoints."
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:3456" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. Health Check",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/health" }
+    },
+    {
+      "name": "2. Login (Admin)",
+      "event": [{
+        "listen": "test",
+        "script": { "exec": ["const d = pm.response.json(); if (d.token) pm.collectionVariables.set('token', d.token);"] }
+      }],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"email\":\"admin@claimshield.com\",\"password\":\"Admin@1234\"}" },
+        "url": "{{baseUrl}}/api/auth/login"
+      }
+    },
+    {
+      "name": "3. Dashboard Summary",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/dashboard/summary"
+      }
+    },
+    {
+      "name": "4. List Claims (Paginated)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/claims?page=1&pageSize=25&provider_type=Specialist%20Office"
+      }
+    },
+    {
+      "name": "5. ML Model Metrics",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/ml/metrics"
+      }
+    },
+    {
+      "name": "6. ML Ensemble Predict",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }, { "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"provider_type\":\"Specialist Office\",\"provider_specialty\":\"Cardiology\",\"claim_type\":\"Laboratory\",\"admission_type\":\"Elective\",\"billed_amount\":980000,\"num_procedures\":9,\"distance_miles\":720,\"length_of_stay\":0,\"submitted_late\":true}" },
+        "url": "{{baseUrl}}/api/ml/predict"
+      }
+    },
+    {
+      "name": "7. AI Chatbot (RAG)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }, { "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"message\":\"Check claim CLM-8762\"}" },
+        "url": "{{baseUrl}}/api/ai/chat"
+      }
+    },
+    {
+      "name": "8. GenAI Studio — SIU Brief",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }, { "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"type\":\"siu_brief\",\"claim_ref\":\"CLM-8762\"}" },
+        "url": "{{baseUrl}}/api/genai/generate"
+      }
+    },
+    {
+      "name": "9. Prompt Optimization Report",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/prompts/report"
+      }
+    },
+    {
+      "name": "10. Multi-Database Status",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/databases/status"
+      }
+    },
+    {
+      "name": "11. Run ETL Pipeline",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }, { "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{}" },
+        "url": "{{baseUrl}}/api/etl/run"
+      }
+    }
+  ]
+}

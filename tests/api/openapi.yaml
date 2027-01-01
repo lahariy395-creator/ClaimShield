@@ -1,0 +1,51 @@
+openapi: 3.0.3
+info:
+  title: Health Insurance Claims & Fraud Risk Assessment API
+  version: 2.0.0
+  description: REST API for Authentication, Claims Management, Fraud Scoring, ML Predictions, ETL, RAG Chatbot, GenAI Studio, Prompt Optimization & Multi-DB status.
+servers:
+  - url: http://127.0.0.1:3456
+    description: Local Node.js API
+  - url: http://127.0.0.1:8080
+    description: Spring Boot 3.3 Microservice
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+paths:
+  /api/health:
+    get: { summary: Service health check, responses: { '200': { description: Healthy } } }
+  /api/auth/register:
+    post: { summary: Register a new user, responses: { '201': { description: Created }, '400': { description: Validation error }, '409': { description: Duplicate email } } }
+  /api/auth/login:
+    post: { summary: Sign in and receive HttpOnly cookie + token, responses: { '200': { description: Authenticated }, '401': { description: Invalid credentials }, '429': { description: Rate limited } } }
+  /api/auth/me:
+    get: { summary: Current user profile, security: [{ bearerAuth: [] }], responses: { '200': { description: OK }, '401': { description: Unauthorized } } }
+  /api/dashboard/summary:
+    get: { summary: Dashboard KPIs & dataset counts, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+  /api/claims:
+    get: { summary: Paginated filtered claims registry, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+    post: { summary: Submit new claim & score risk, security: [{ bearerAuth: [] }], responses: { '201': { description: Created } } }
+  /api/claims/{id}:
+    get: { summary: Get single claim detail, security: [{ bearerAuth: [] }], responses: { '200': { description: OK }, '404': { description: Not found } } }
+    delete: { summary: Delete claim (admin/owner submitted), security: [{ bearerAuth: [] }], responses: { '200': { description: Deleted }, '403': { description: Forbidden } } }
+  /api/claims/{id}/review:
+    patch: { summary: Adjudicate claim (staff only), security: [{ bearerAuth: [] }], responses: { '200': { description: Updated }, '403': { description: Forbidden } } }
+  /api/ml/metrics:
+    get: { summary: Holdout evaluation metrics for 4 ML models, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+  /api/ml/predict:
+    post: { summary: Run live ensemble ML prediction, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+  /api/etl/status:
+    get: { summary: Latest ETL run & history, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+  /api/etl/run:
+    post: { summary: Execute ETL pipeline (staff only), security: [{ bearerAuth: [] }], responses: { '200': { description: Completed }, '403': { description: Forbidden } } }
+  /api/ai/chat:
+    post: { summary: Send message to RAG AI chatbot (with prompt-injection firewall), security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+  /api/genai/generate:
+    post: { summary: Generate SIU brief, letter, report, or explainer, security: [{ bearerAuth: [] }], responses: { '201': { description: Created } } }
+  /api/prompts/report:
+    get: { summary: Prompt engineering v1 vs v2 token optimization report, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }
+  /api/databases/status:
+    get: { summary: SQLite, PostgreSQL & MongoDB status, security: [{ bearerAuth: [] }], responses: { '200': { description: OK } } }

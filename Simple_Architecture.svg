@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0d9488"/>
+    </marker>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f2035" flood-opacity="0.07"/>
+    </filter>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 38px; font-weight: 800; fill: #0b1f38; }
+      .sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; fill: #526880; }
+      .step-num { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .card-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0b1f38; text-anchor: middle; }
+      .card-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; fill: #526880; text-anchor: middle; }
+      .pill-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0f3a36; text-anchor: middle; }
+      .card { fill: #ffffff; stroke: #d7e3ee; stroke-width: 1.5; filter: url(#softShadow); }
+      .arrow { fill: none; stroke: #0d9488; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr); }
+      .ico { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Clean Soft Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#f4f8fb"/>
+  <rect x="0" y="0" width="1280" height="7" fill="#0d9488"/>
+
+  <!-- Header -->
+  <text x="64" y="88" class="title">Simple System Architecture</text>
+  <text x="64" y="120" class="sub">Health Insurance Claims Management &amp; Fraud Risk Assessment System</text>
+
+  <!-- ===================== 5 CLEAN CARDS IN ONE ROW ===================== -->
+
+  <!-- Card 1: Users -->
+  <g transform="translate(64, 210)">
+    <rect class="card" x="0" y="0" width="194" height="250" rx="18"/>
+    <circle cx="97" cy="64" r="32" fill="#e6f7f5"/>
+    <circle class="ico" stroke="#0d9488" cx="97" cy="54" r="10"/>
+    <path class="ico" stroke="#0d9488" d="M 79 80 C 79 68, 115 68, 115 80"/>
+    <text x="97" y="136" class="card-title">Users</text>
+    <text x="97" y="168" class="card-sub">Policyholder</text>
+    <text x="97" y="190" class="card-sub">Adjuster</text>
+    <text x="97" y="212" class="card-sub">Admin / SIU</text>
+    <circle cx="97" cy="0" r="15" fill="#0d9488"/>
+    <text x="97" y="5" class="step-num">1</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line class="arrow" x1="264" y1="335" x2="296" y2="335"/>
+
+  <!-- Card 2: Frontend -->
+  <g transform="translate(304, 210)">
+    <rect class="card" x="0" y="0" width="194" height="250" rx="18"/>
+    <circle cx="97" cy="64" r="32" fill="#ebf3fe"/>
+    <rect class="ico" stroke="#2563eb" x="78" y="48" width="38" height="28" rx="4"/>
+    <line class="ico" stroke="#2563eb" x1="78" y1="58" x2="116" y2="58"/>
+    <line class="ico" stroke="#2563eb" x1="87" y1="84" x2="107" y2="84"/>
+    <text x="97" y="136" class="card-title">Frontend</text>
+    <text x="97" y="168" class="card-sub">Login &amp; Register</text>
+    <text x="97" y="190" class="card-sub">Dashboard &amp; Charts</text>
+    <text x="97" y="212" class="card-sub">HTML • CSS • JS</text>
+    <circle cx="97" cy="0" r="15" fill="#2563eb"/>
+    <text x="97" y="5" class="step-num">2</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line class="arrow" x1="504" y1="335" x2="536" y2="335"/>
+
+  <!-- Card 3: Backend API -->
+  <g transform="translate(544, 210)">
+    <rect class="card" x="0" y="0" width="194" height="250" rx="18"/>
+    <circle cx="97" cy="64" r="32" fill="#e6f7f5"/>
+    <rect class="ico" stroke="#0d9488" x="79" y="46" width="36" height="14" rx="3"/>
+    <rect class="ico" stroke="#0d9488" x="79" y="66" width="36" height="14" rx="3"/>
+    <text x="97" y="136" class="card-title">Backend API</text>
+    <text x="97" y="168" class="card-sub">Node.js &amp; Spring Boot</text>
+    <text x="97" y="190" class="card-sub">Login &amp; Role Checks</text>
+    <text x="97" y="212" class="card-sub">REST Endpoints</text>
+    <circle cx="97" cy="0" r="15" fill="#0d9488"/>
+    <text x="97" y="5" class="step-num">3</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line class="arrow" x1="744" y1="335" x2="776" y2="335"/>
+
+  <!-- Card 4: AI & Fraud Engine -->
+  <g transform="translate(784, 210)">
+    <rect class="card" x="0" y="0" width="194" height="250" rx="18"/>
+    <circle cx="97" cy="64" r="32" fill="#fef5e2"/>
+    <path class="ico" stroke="#d97706" d="M 97 44 L 113 51 V 65 C 113 76, 105 83, 97 86 C 89 83, 81 76, 81 65 V 51 Z"/>
+    <polyline class="ico" stroke="#d97706" points="90,65 95,70 105,59"/>
+    <text x="97" y="136" class="card-title">AI &amp; ML Engine</text>
+    <text x="97" y="168" class="card-sub">Fraud Risk Score</text>
+    <text x="97" y="190" class="card-sub">4 ML Models (82.9%)</text>
+    <text x="97" y="212" class="card-sub">Chatbot &amp; GenAI</text>
+    <circle cx="97" cy="0" r="15" fill="#d97706"/>
+    <text x="97" y="5" class="step-num">4</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <line class="arrow" x1="984" y1="335" x2="1016" y2="335"/>
+
+  <!-- Card 5: Database -->
+  <g transform="translate(1024, 210)">
+    <rect class="card" x="0" y="0" width="194" height="250" rx="18"/>
+    <circle cx="97" cy="64" r="32" fill="#e8eef6"/>
+    <ellipse class="ico" stroke="#0b1f38" cx="97" cy="50" rx="17" ry="6"/>
+    <path class="ico" stroke="#0b1f38" d="M 80 50 V 76 C 80 80, 114 80, 114 76 V 50"/>
+    <path class="ico" stroke="#0b1f38" d="M 80 63 C 80 67, 114 67, 114 63"/>
+    <text x="97" y="136" class="card-title">Database</text>
+    <text x="97" y="168" class="card-sub">SQLite (Active)</text>
+    <text x="97" y="190" class="card-sub">PostgreSQL</text>
+    <text x="97" y="212" class="card-sub">MongoDB</text>
+    <circle cx="97" cy="0" r="15" fill="#0b1f38"/>
+    <text x="97" y="5" class="step-num">5</text>
+  </g>
+
+  <!-- Bottom Simple Flow Summary Strip -->
+  <rect x="140" y="535" width="1000" height="72" rx="36" fill="#e6f7f5" stroke="#99e0d5" stroke-width="1.2"/>
+  <text x="640" y="577" class="pill-text">
+    Submit Claim   →   Check Security &amp; Rules   →   Predict Fraud Risk   →   Save Result   →   Human Approves or Flags
+  </text>
+
+  <text x="640" y="660" class="card-sub">Simple 5-Step Flow  •  Easy to Present &amp; Understand</text>
+</svg>

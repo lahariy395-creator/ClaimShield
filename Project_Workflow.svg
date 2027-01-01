@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 780" width="1400" height="780">
+  <defs>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" height="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" height="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" height="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" height="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" height="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="126%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0b1f38" flood-opacity="0.07"/>
+    </filter>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 38px; font-weight: 800; fill: #0b1f38; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; fill: #526880; }
+      .card { fill: #ffffff; stroke: #d7e3ee; stroke-width: 1.5; filter: url(#cardShadow); }
+      .step-num { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; text-anchor: middle; }
+      .card-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0b1f38; text-anchor: middle; }
+      .card-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #526880; text-anchor: middle; }
+      .pill { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; text-anchor: middle; }
+      .branch-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; text-anchor: middle; }
+      .ico { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .arr-t { fill: none; stroke: #0d9488; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrTeal); }
+      .arr-b { fill: none; stroke: #2563eb; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrBlue); }
+      .arr-g { fill: none; stroke: #16a34a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrGreen); }
+      .arr-r { fill: none; stroke: #dc2626; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrRed); }
+      .arr-s { fill: none; stroke: #475569; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6,5; marker-end: url(#arrSlate); }
+    </style>
+  </defs>
+
+  <!-- Clean Soft Background -->
+  <rect x="0" y="0" width="1400" height="780" fill="#f4f8fb"/>
+  <rect x="0" y="0" width="1400" height="8" fill="url(#topBar)"/>
+  <circle cx="1360" cy="60" r="130" fill="#e6f7f5" opacity="0.55"/>
+  <circle cx="40" cy="740" r="120" fill="#ebf3fe" opacity="0.55"/>
+
+  <!-- Header -->
+  <text x="64" y="74" class="title">Project Workflow</text>
+  <text x="64" y="104" class="subtitle">Health Insurance Claims Management &amp; Fraud Risk Assessment System</text>
+
+  <!-- Legend badge -->
+  <rect x="1102" y="46" width="234" height="36" rx="18" fill="#ffffff" stroke="#d7e3ee" stroke-width="1.2"/>
+  <text x="1219" y="69" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;font-weight:700;fill:#0f766e;text-anchor:middle;">Claim Submission → Final Decision</text>
+
+  <!-- =================================================================== -->
+  <!-- ROW 1: STEPS 1 -> 2 -> 3 -> 4                                       -->
+  <!-- =================================================================== -->
+
+  <!-- Step 1: Login & Role Check -->
+  <g transform="translate(64, 166)">
+    <rect class="card" x="0" y="0" width="256" height="196" rx="16"/>
+    <circle cx="128" cy="0" r="18" fill="#0d9488"/>
+    <text x="128" y="5" class="step-num">1</text>
+    <circle cx="128" cy="56" r="28" fill="#e6f7f5"/>
+    <rect class="ico" stroke="#0d9488" x="116" y="53" width="24" height="17" rx="3"/>
+    <path class="ico" stroke="#0d9488" d="M 121 53 V 48 A 7 7 0 0 1 135 48 V 53"/>
+    <text x="128" y="110" class="card-title">Login &amp; Role Check</text>
+    <text x="128" y="135" class="card-sub">Verify user &amp; load RBAC</text>
+    <rect x="34" y="152" width="188" height="26" rx="13" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="128" y="169" class="pill" fill="#0f766e">Member • Adjuster • SIU • Admin</text>
+  </g>
+
+  <line class="arr-t" x1="326" y1="264" x2="386" y2="264"/>
+
+  <!-- Step 2: Submit Claim -->
+  <g transform="translate(394, 166)">
+    <rect class="card" x="0" y="0" width="256" height="196" rx="16"/>
+    <circle cx="128" cy="0" r="18" fill="#2563eb"/>
+    <text x="128" y="5" class="step-num">2</text>
+    <circle cx="128" cy="56" r="28" fill="#ebf3fe"/>
+    <rect class="ico" stroke="#2563eb" x="115" y="41" width="26" height="30" rx="3"/>
+    <line class="ico" stroke="#2563eb" x1="121" y1="50" x2="135" y2="50"/>
+    <line class="ico" stroke="#2563eb" x1="121" y1="57" x2="135" y2="57"/>
+    <line class="ico" stroke="#2563eb" x1="121" y1="64" x2="130" y2="64"/>
+    <text x="128" y="110" class="card-title">Submit Claim</text>
+    <text x="128" y="135" class="card-sub">Amount, hospital, specialty</text>
+    <rect x="38" y="152" width="180" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="128" y="169" class="pill" fill="#1d4ed8">Online • Paper • Phone Input</text>
+  </g>
+
+  <line class="arr-b" x1="656" y1="264" x2="716" y2="264"/>
+
+  <!-- Step 3: Check & Store -->
+  <g transform="translate(724, 166)">
+    <rect class="card" x="0" y="0" width="256" height="196" rx="16"/>
+    <circle cx="128" cy="0" r="18" fill="#0f766e"/>
+    <text x="128" y="5" class="step-num">3</text>
+    <circle cx="128" cy="56" r="28" fill="#e6f7f5"/>
+    <ellipse class="ico" stroke="#0f766e" cx="128" cy="45" rx="15" ry="6"/>
+    <path class="ico" stroke="#0f766e" d="M 113 45 V 66 C 113 70, 143 70, 143 66 V 45"/>
+    <path class="ico" stroke="#0f766e" d="M 113 55.5 C 113 59.5, 143 59.5, 143 55.5"/>
+    <text x="128" y="110" class="card-title">Check &amp; Store</text>
+    <text x="128" y="135" class="card-sub">Data quality &amp; duplicate check</text>
+    <rect x="34" y="152" width="188" height="26" rx="13" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="128" y="169" class="pill" fill="#0f766e">SQLite DB • 90.85% Quality</text>
+  </g>
+
+  <line class="arr-t" x1="986" y1="264" x2="1046" y2="264"/>
+
+  <!-- Step 4: Dual Fraud Scoring -->
+  <g transform="translate(1054, 166)">
+    <rect x="0" y="0" width="282" height="196" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.2" filter="url(#cardShadow)"/>
+    <circle cx="141" cy="0" r="18" fill="#d97706"/>
+    <text x="141" y="5" class="step-num">4</text>
+    <circle cx="141" cy="56" r="28" fill="#fef3c7"/>
+    <path class="ico" stroke="#d97706" d="M 141 40 L 155 46 V 57 C 155 66, 148 72, 141 75 C 134 72, 127 66, 127 57 V 46 Z"/>
+    <polyline class="ico" stroke="#d97706" points="135,57 139.5,61.5 148,52"/>
+    <text x="141" y="110" class="card-title">Dual Fraud Scoring</text>
+    <text x="141" y="135" class="card-sub">Rules (0–100) + 4 ML Models</text>
+    <rect x="34" y="152" width="214" height="26" rx="13" fill="#fef3c7" stroke="#fcd34d" stroke-width="1"/>
+    <text x="141" y="169" class="pill" fill="#92400e">82.91% Acc • 0.034 ms (p50)</text>
+  </g>
+
+  <!-- Vertical drop from Step 4 to Decision Diamond -->
+  <line class="arr-t" x1="1195" y1="364" x2="1195" y2="412"/>
+
+  <!-- =================================================================== -->
+  <!-- ROW 2: DECISION DIAMOND + LOW RISK FAST TRACK & HIGH RISK PATH      -->
+  <!-- =================================================================== -->
+
+  <!-- Decision Diamond: Risk Level? -->
+  <g transform="translate(1195, 492)">
+    <polygon points="0,-72 96,0 0,72 -96,0" fill="#ffffff" stroke="#d97706" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <text x="0" y="-4" style="font-family:'Segoe UI',Arial,sans-serif;font-size:15.5px;font-weight:800;fill:#0b1f38;text-anchor:middle;">Risk</text>
+    <text x="0" y="16" style="font-family:'Segoe UI',Arial,sans-serif;font-size:15.5px;font-weight:800;fill:#0b1f38;text-anchor:middle;">Level?</text>
+  </g>
+
+  <!-- Branch A: Low Risk (Right / Down shortcut to Notify & Dashboard? Better: straight down to Low Risk card!) -->
+  <line class="arr-g" x1="1195" y1="566" x2="1195" y2="612"/>
+  <rect x="1126" y="574" width="138" height="22" rx="11" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+  <text x="1195" y="589" class="branch-lbl" fill="#15803d">Low Risk (0–27)</text>
+
+  <!-- Fast-Track Auto-Approval Pill Card -->
+  <g transform="translate(1054, 620)">
+    <rect x="0" y="0" width="282" height="84" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="2" filter="url(#cardShadow)"/>
+    <circle cx="44" cy="42" r="20" fill="#dcfce7"/>
+    <polyline class="ico" stroke="#16a34a" points="36,42 42,48 53,36"/>
+    <text x="160" y="36" style="font-family:'Segoe UI',Arial,sans-serif;font-size:15.5px;font-weight:700;fill:#14532d;text-anchor:middle;">Fast-Track Approval</text>
+    <text x="160" y="58" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;fill:#166534;text-anchor:middle;">Cleared for payout &amp; recorded</text>
+  </g>
+
+  <!-- Branch B: Medium / High / Critical (Leftward flow: Step 5 -> Step 6 -> Step 7) -->
+  <line class="arr-r" x1="1096" y1="492" x2="994" y2="492"/>
+  <rect x="1002" y="458" width="90" height="22" rx="11" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="1047" y="473" class="branch-lbl" fill="#b91c1c">Flagged</text>
+
+  <!-- Step 5: Alerts & Audit Log (Right of Row 2 left section) -->
+  <g transform="translate(724, 412)">
+    <rect class="card" x="0" y="0" width="262" height="162" rx="16"/>
+    <circle cx="131" cy="0" r="18" fill="#dc2626"/>
+    <text x="131" y="5" class="step-num">5</text>
+    <circle cx="131" cy="48" r="24" fill="#fef2f2"/>
+    <path class="ico" stroke="#dc2626" d="M 121 55 H 141 L 138 51 V 43 A 7 7 0 0 0 124 43 V 51 Z"/>
+    <line class="ico" stroke="#dc2626" x1="128.5" y1="59" x2="133.5" y2="59"/>
+    <text x="131" y="96" class="card-title">Alerts &amp; Audit Log</text>
+    <text x="131" y="120" class="card-sub">Flag Medium / High / Critical</text>
+    <text x="131" y="140" class="card-sub">Log every user action</text>
+  </g>
+
+  <line class="arr-r" x1="718" y1="492" x2="660" y2="492"/>
+
+  <!-- Step 6: AI-Assisted Review -->
+  <g transform="translate(394, 412)">
+    <rect class="card" x="0" y="0" width="258" height="162" rx="16"/>
+    <circle cx="129" cy="0" r="18" fill="#7c3aed"/>
+    <text x="129" y="5" class="step-num">6</text>
+    <circle cx="129" cy="48" r="24" fill="#f5f3ff"/>
+    <path class="ico" stroke="#7c3aed" d="M 116 38 H 142 V 54 H 128 L 121 61 V 54 H 116 Z"/>
+    <text x="129" y="96" class="card-title">AI-Assisted Review</text>
+    <text x="129" y="120" class="card-sub">Ask AI Chatbot (live citations)</text>
+    <text x="129" y="140" class="card-sub">GenAI Briefs &amp; Letters</text>
+  </g>
+
+  <line class="arr-b" x1="388" y1="492" x2="328" y2="492"/>
+
+  <!-- Step 7: Final Human Decision -->
+  <g transform="translate(64, 412)">
+    <rect x="0" y="0" width="256" height="162" rx="16" fill="#f0fdfa" stroke="#0d9488" stroke-width="2.2" filter="url(#cardShadow)"/>
+    <circle cx="128" cy="0" r="18" fill="#0d9488"/>
+    <text x="128" y="5" class="step-num">7</text>
+    <circle cx="128" cy="48" r="24" fill="#ccfbf1"/>
+    <rect class="ico" stroke="#0f766e" x="117" y="36" width="22" height="24" rx="4"/>
+    <polyline class="ico" stroke="#0f766e" points="122,48 126.5,52.5 135,43.5"/>
+    <text x="128" y="96" class="card-title">Final Decision</text>
+    <text x="128" y="120" class="card-sub">Human Adjuster / SIU</text>
+    <text x="128" y="140" class="card-sub">Approve • Escalate • Deny</text>
+  </g>
+
+  <!-- Step 7 down to Notify & Dashboard bar -->
+  <line class="arr-t" x1="192" y1="576" x2="192" y2="612"/>
+
+  <!-- Final Outcome Bar: Notify Policyholder & Update Dashboard -->
+  <g transform="translate(64, 620)">
+    <rect x="0" y="0" width="922" height="84" rx="14" fill="#0b1f38" filter="url(#cardShadow)"/>
+    <circle cx="48" cy="42" r="20" fill="#134e4a"/>
+    <path class="ico" stroke="#5eead4" d="M 38 35 H 58 V 49 H 38 Z"/>
+    <polyline class="ico" stroke="#5eead4" points="38,35 48,43 58,35"/>
+    <text x="86" y="36" style="font-family:'Segoe UI',Arial,sans-serif;font-size:17px;font-weight:700;fill:#ffffff;">Notify Policyholder &amp; Update Analytics Dashboard</text>
+    <text x="86" y="59" style="font-family:'Segoe UI',Arial,sans-serif;font-size:13px;fill:#cbd5e1;">Status saved to database • Audit trail preserved • Live risk metrics refreshed for all roles</text>
+  </g>
+
+  <!-- Connector from Fast-Track Approval into Final Outcome Bar -->
+  <line class="arr-g" x1="1050" y1="662" x2="994" y2="662"/>
+
+  <!-- Footer Note -->
+  <text x="700" y="746" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;fill:#526880;text-anchor:middle;">Human-in-the-loop workflow: Automated rules &amp; ML models prioritize risk, while final claim decisions remain with authorized staff.</text>
+</svg>

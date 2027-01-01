@@ -1,0 +1,31 @@
+name: ClaimShield CI Checks
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  test-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Syntax check, train ML & run ETL
+        run: |
+          node --check server.js
+          npm run train:ml
+          npm run run:etl
+
+      - name: Run ML Accuracy Quality Gate
+        run: npm run test:accuracy
+
+      - name: Run Unit, Frontend, API & Security Test Suites
+        run: npm test
+
+      - name: Run Performance & Prompt Optimization Benchmark
+        run: npm run benchmark
